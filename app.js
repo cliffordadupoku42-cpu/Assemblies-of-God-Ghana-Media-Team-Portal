@@ -231,12 +231,7 @@ if(db){
 }else{
   loadPublicContent();
   $("#applicationMessage").textContent="Portal preview mode: connect Supabase to enable applications, sign-in and member services.";
-}// Supabase browser configuration: use only the Project URL and anon/public key.
-// Never place a Supabase service-role key in this file.
-const SUPABASE_URL = "";
-const SUPABASE_ANON_KEY = "";
-const configured =
-  SUPABASE_URL.trim().length > 0 &&
+
   SUPABASE_ANON_KEY.trim().length > 0 &&
   !SUPABASE_URL.startsWith("YOUR_") &&
   !SUPABASE_ANON_KEY.startsWith("YOUR_");
